@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Pack-Apparence`
 
 Charge les ressources des modèles d’apparence depuis des paquets GsP.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation

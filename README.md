@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Pack-Apparence`
 
 Loads resources for appearance templates from GsP packs.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation
